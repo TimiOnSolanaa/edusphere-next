@@ -106,7 +106,7 @@ export default function FlashcardsPage() {
         </button>
       </div>
 
-      {isFlipped && (
+      {flipped && (
         <div className="flex gap-3">
           <button onClick={() => { setMastered(m => ({...m,[index]:false})); setFlipped(false); setIndex(Math.min(cards.length-1,index+1)); }}
             className="flex-1 py-3 rounded-xl border-2 border-red-500/40 text-red-400 hover:bg-red-500/10 font-semibold flex items-center justify-center gap-2 transition-all">
